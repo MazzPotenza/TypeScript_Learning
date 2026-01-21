@@ -1,0 +1,15 @@
+var age = 22;
+var isDone = false;
+var greeting = "Hello Typescript";
+var merge = "are you there? ".concat(greeting);
+var response = "success";
+var orderId;
+orderId = 101;
+console.log(age);
+console.log(isDone);
+console.log(greeting);
+console.log(merge);
+console.log(response);
+console.log(orderId);
+orderId = "102";
+console.log(orderId);
